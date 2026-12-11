@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MONOSTORE - E-commerce Application
 
 A full-stack e-commerce application built with the MERN stack (MongoDB, Express, React, Node.js).
@@ -66,3 +67,6 @@ A full-stack e-commerce application built with the MERN stack (MongoDB, Express,
 
 ## 📄 License
 This project is open source.
+=======
+# monocart-backend
+>>>>>>> 6d56f1368860762e0f63a2009170bd4d1fcd46b4
