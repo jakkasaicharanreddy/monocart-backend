@@ -19,7 +19,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api/users', userRoutes);
 
-const dbUri = process.env.MONGO_URI || process.env.MONGODB_URI || 'mongodb://localhost:27017/ecommerce_clone';
+const dbUri = process.env.MONGO_URI || process.env.MONGODB_URI || 'mongodb+srv://jakkasaicharan:<db_password>@cluster0.lm5x8nq.mongodb.net/ecommerce_clone';
 
 mongoose.connect(dbUri)
   .then(() => console.log('MongoDB connected'))
@@ -27,7 +27,7 @@ mongoose.connect(dbUri)
 
 // 👇 Add this block here
 setInterval(() => {
-  https.get('https://monostore.onrender.com/api/products', (res) => {
+  https.get('https://monocart.onrender.com/api/products', (res) => {
     console.log(`Keep-alive ping: ${res.statusCode}`);
   }).on('error', (err) => {
     console.log('Keep-alive error:', err.message);
